@@ -1041,7 +1041,7 @@ Optimizing module lif_neuron.
 2.13. Executing WREDUCE pass (reducing word size of cells).
 Removed top 3 bits (of 7) from port B of cell lif_neuron.$mul$RTL_Modules/Neuromorphic/lif_neuron.v:22$1 ($mul).
 Removed top 4 bits (of 23) from port Y of cell lif_neuron.$mul$RTL_Modules/Neuromorphic/lif_neuron.v:22$1 ($mul).
-Removed top 4 bits (of 17) from port B of cell lif_neuron.$ge$RTL_Modules/Neuromorphic/lif_neuron.v:40$5 ($ge).
+Removed top 3 bits (of 17) from port B of cell lif_neuron.$ge$RTL_Modules/Neuromorphic/lif_neuron.v:40$5 ($ge).
 Removed top 1 bits (of 17) from port B of cell lif_neuron.$lt$RTL_Modules/Neuromorphic/lif_neuron.v:47$6 ($lt).
 Removed top 1 bits (of 17) from port B of cell lif_neuron.$gt$RTL_Modules/Neuromorphic/lif_neuron.v:50$7 ($gt).
 Removed top 4 bits (of 32) from wire lif_neuron.leak_product.
@@ -1099,10 +1099,10 @@ Generating RTLIL representation for module `\$__CMP2LCU'.
 Successfully finished Verilog frontend.
 
 2.22.3. Continuing TECHMAP pass.
-Using template $paramod$38bad6c87e43550594c5fb171c6c36e74b283f13\_80_lcu_cmp_ for cells of type $ge.
+Using template $paramod$5097e5e400c8c9cea8a58996a9f59a1bca0c4957\_80_lcu_cmp_ for cells of type $ge.
 Using template $paramod$5fe847750cbcd05abffda4c8e0c91981bd0af79d\_80_lcu_cmp_ for cells of type $lt.
 Using template $paramod$9f9391a2829862c4759850d61416551b931178be\_80_lcu_cmp_ for cells of type $gt.
-Using template $paramod$0e6b897c30e7e58b2a42ce30ac9a786098cae9be\$__CMP2LCU for cells of type $__CMP2LCU.
+Using template $paramod$10b060a73f7e560aaf4c972e516e9ab3b78d67d5\$__CMP2LCU for cells of type $__CMP2LCU.
 Using template $paramod$315efaedcd0536592fd9e68dc1c96ae181812170\_80_lcu_cmp_ for cells of type $gt.
 Using template $paramod$4c1d9a6076cdeb6e379608d1e21c1714a5891728\$__CMP2LCU for cells of type $__CMP2LCU.
 Using template $paramod$0dbe6f4486f156d9b0cc4165f07bb8a3c41a3fc9\$__CMP2LCU for cells of type $__CMP2LCU.
@@ -1182,8 +1182,8 @@ Optimizing module lif_neuron.
 
 2.25.2. Executing OPT_MERGE pass (detect identical cells).
 Finding identical cells in module `\lif_neuron'.
-<suppressed ~135 debug messages>
-Removed a total of 45 cells.
+<suppressed ~138 debug messages>
+Removed a total of 46 cells.
 
 2.25.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
 Running muxtree optimizer on module \lif_neuron..
@@ -1205,7 +1205,7 @@ Removed a total of 0 cells.
 
 2.25.7. Executing OPT_CLEAN pass (remove unused cells and wires).
 Finding unused cells or wires in module \lif_neuron..
-Removed 0 unused cells and 793 unused wires.
+Removed 0 unused cells and 794 unused wires.
 <suppressed ~1 debug messages>
 
 2.25.8. Executing OPT_EXPR pass (perform const folding).
@@ -1408,7 +1408,7 @@ Using template $paramod\_80_xilinx_lcu\WIDTH=s32'0000000000000000000000000000001
 Using extmapper simplemap for cells of type $pos.
 Using extmapper simplemap for cells of type $xor.
 No more expansions possible.
-<suppressed ~203 debug messages>
+<suppressed ~202 debug messages>
 
 2.36. Executing OPT pass (performing simple optimizations).
 
@@ -1479,7 +1479,7 @@ Optimizing module lif_neuron.
 2.40. Executing ABC pass (technology mapping using ABC).
 
 2.40.1. Extracting gate netlist of module `\lif_neuron' to `<abc-temp-dir>/input.blif'..
-Extracted 150 gates and 205 wires to a netlist network with 53 inputs and 47 outputs.
+Extracted 149 gates and 204 wires to a netlist network with 53 inputs and 47 outputs.
 
 2.40.1.1. Executing ABC.
 Running ABC command: "<yosys-exe-dir>/yosys-abc" -s -f <abc-temp-dir>/abc.script 2>&1
@@ -1503,11 +1503,11 @@ ABC: + write_blif <abc-temp-dir>/output.blif
 
 2.40.1.2. Re-integrating ABC results.
 ABC RESULTS:              $lut cells:       47
-ABC RESULTS:        internal signals:      105
+ABC RESULTS:        internal signals:      104
 ABC RESULTS:           input signals:       53
 ABC RESULTS:          output signals:       47
 Removing temp directory.
-Removed 0 unused cells and 154 unused wires.
+Removed 0 unused cells and 153 unused wires.
 
 2.41. Executing TECHMAP pass (map to technology primitives).
 
@@ -1554,20 +1554,20 @@ Successfully finished Verilog frontend.
 
 2.43.3. Continuing TECHMAP pass.
 Using template $paramod\$lut\WIDTH=32'00000000000000000000000000000010\LUT=4'0110 for cells of type $lut.
-Using template $paramod$251994398653c4cf8de320f1e306e535d5d2d624\$lut for cells of type $lut.
-Using template $paramod$7bb6a37e65823eeb4b38c370fec30ab082759a14\$lut for cells of type $lut.
-Using template $paramod$cd6c4b4da6d8737b72fd2dc8f5d83d8967445809\$lut for cells of type $lut.
-Using template $paramod$ee19d45db61acb4c70d938b97483a4ed4b792645\$lut for cells of type $lut.
-Using template $paramod$f9afe1977849ff53ec0293cf68e6dd67302c1c4e\$lut for cells of type $lut.
 Using template $paramod$9ae0f136c9ed34a2deb323e9b2a3a520eea61514\$lut for cells of type $lut.
-Using template $paramod$c362ad8dedc7d166ed978091aca319ab1e81a2d4\$lut for cells of type $lut.
-Using template $paramod\$lut\WIDTH=32'00000000000000000000000000000010\LUT=4'0100 for cells of type $lut.
+Using template $paramod$ee19d45db61acb4c70d938b97483a4ed4b792645\$lut for cells of type $lut.
+Using template $paramod$cd6c4b4da6d8737b72fd2dc8f5d83d8967445809\$lut for cells of type $lut.
+Using template $paramod$7bb6a37e65823eeb4b38c370fec30ab082759a14\$lut for cells of type $lut.
 Using template $paramod$80fd3f90b6a7b38da9d25588666decbe3adaf5ec\$lut for cells of type $lut.
+Using template $paramod$c362ad8dedc7d166ed978091aca319ab1e81a2d4\$lut for cells of type $lut.
 Using template $paramod$200337237619ba4c0bed9a492562f1d1b57fb569\$lut for cells of type $lut.
+Using template $paramod$f9afe1977849ff53ec0293cf68e6dd67302c1c4e\$lut for cells of type $lut.
+Using template $paramod$251994398653c4cf8de320f1e306e535d5d2d624\$lut for cells of type $lut.
+Using template $paramod\$lut\WIDTH=32'00000000000000000000000000000010\LUT=4'0100 for cells of type $lut.
 Using template $paramod$33e58adf67c6b686a154c9ce8ebbc4b04b8cabc5\$lut for cells of type $lut.
 Using template $paramod$b297295e19b03521716155b85537bbe86d6a9ae6\$lut for cells of type $lut.
 Using template $paramod\$lut\WIDTH=32'00000000000000000000000000000010\LUT=4'1000 for cells of type $lut.
-Using template $paramod$c07c5deaeb42bed8e906767b3224497f6102d309\$lut for cells of type $lut.
+Using template $paramod$a8ae9cbb552a6bd980d164ce8da0c1a604aacf67\$lut for cells of type $lut.
 No more expansions possible.
 <suppressed ~248 debug messages>
 
@@ -1638,7 +1638,7 @@ Found and reported 0 problems.
      LUT5                            4
      LUT6                            8
 
-End of script. Logfile hash: 9ad4fbd619, CPU: user 7.10s system 0.07s, MEM: 686.49 MB peak
+End of script. Logfile hash: cba8a7e192, CPU: user 7.37s system 0.07s, MEM: 686.49 MB peak
 Yosys 0.33 (git sha1 2584903a060)
-Time spent: 56% 19x read_verilog (4 sec), 11% 1x synth_xilinx (0 sec), ...
+Time spent: 59% 19x read_verilog (4 sec), 10% 1x synth_xilinx (0 sec), ...
 

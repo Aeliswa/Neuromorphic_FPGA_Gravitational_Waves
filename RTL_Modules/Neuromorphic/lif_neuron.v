@@ -37,8 +37,8 @@ module lif_neuron (
             spike <= 1'b0;
 
             if (enable) begin
-                if (integrated_potential >=
-                    {THRESHOLD[15], THRESHOLD}) begin
+                if ($signed(integrated_potential) >=
+                    $signed({THRESHOLD[15], THRESHOLD})) begin
 
                     spike <= 1'b1;
                     membrane_potential <= 16'sd0;

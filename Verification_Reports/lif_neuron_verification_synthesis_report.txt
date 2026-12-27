@@ -77,3 +77,36 @@ for future event-driven architecture development.
 
 =================================
 END OF REPORT
+
+
+7. NUMERICAL STRESS VERIFICATION UPDATE
+---------------------------------------
+Original functional tests: 6/6 PASS
+Numerical stress tests: 26/26 PASS
+Combined tests: 32/32 PASS
+
+A Verilog signedness issue in the threshold comparison
+was identified and corrected using explicit signed casts.
+
+8. CORRECTED ARTIX-7 SYNTHESIS
+------------------------------
+Yosys version: 0.33
+Total mapped cells: 74
+Total LUTs: 47
+FDCE flip-flops: 17
+DSP48E1: 1
+CARRY4: 8
+BUFG: 1
+Estimated logic cells: 30
+Design-check problems: 0
+
+Resource counts remained unchanged after correction.
+
+9. UPDATED CONCLUSION
+---------------------
+The corrected LIF neuron passed 32 functional and
+numerical verification checks and was successfully
+mapped to the Artix-7 FPGA architecture.
+
+The signed threshold comparison correction did not
+increase the reported FPGA resource utilization.

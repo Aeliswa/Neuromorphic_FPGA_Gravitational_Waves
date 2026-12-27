@@ -1,0 +1,63 @@
+LIF NEURON NUMERICAL STRESS TEST REPORT
+=======================================
+
+1. DESIGN
+---------
+Module: RTL_Modules/Neuromorphic/lif_neuron.v
+Arithmetic: Signed Q4.12
+Leak factor: 0.875
+Threshold: 1.0
+
+2. ORIGINAL FUNCTIONAL VERIFICATION
+-----------------------------------
+Tests: 6
+Passed: 6
+Failed: 0
+Result: PASS
+
+3. NUMERICAL STRESS VERIFICATION
+--------------------------------
+Positive current and leakage: 4/4 PASS
+Negative current and leakage: 4/4 PASS
+Repeated threshold firing: 6/6 PASS
+Positive input boundary: 1/1 PASS
+Negative input and saturation: 2/2 PASS
+Zero current: 2/2 PASS
+Reset and disabled-state checks: 7/7 PASS
+
+Total stress tests: 26
+Passed: 26
+Failed: 0
+Result: PASS
+
+4. BUG IDENTIFICATION AND CORRECTION
+------------------------------------
+Issue:
+Negative integrated membrane values were incorrectly
+interpreted during the threshold comparison because
+Verilog concatenations are unsigned by default.
+
+Correction:
+Explicit signed casting was applied to both operands
+of the threshold comparison using $signed().
+
+5. FINAL VERIFICATION
+---------------------
+Original tests: 6/6 PASS
+Stress tests: 26/26 PASS
+Combined tests: 32/32 PASS
+Compilation warnings: NONE
+
+6. CONCLUSION
+-------------
+The signed threshold comparison correction resolved
+the negative-input verification failures.
+
+The standalone fixed-point LIF neuron passed both
+functional and numerical stress verification suites.
+
+The three-layer gravitational-wave integration was
+not modified during this correction.
+
+=======================================
+END OF REPORT

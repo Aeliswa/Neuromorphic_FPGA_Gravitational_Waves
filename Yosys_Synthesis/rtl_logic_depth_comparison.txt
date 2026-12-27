@@ -1,0 +1,30 @@
+
+RTL LOGIC DEPTH COMPARISON
+==========================
+
+Original chained addition:
+Longest topological path: 31
+
+Balanced adder tree:
+Longest topological path: 23
+
+Logic path reduction: 25.81%
+
+Generic Yosys cells:
+Original: 292
+Balanced: 292
+
+ABC mapped cells:
+Original: 266
+Balanced: 329
+
+Flip-flops:
+Both: 17
+
+Conclusion:
+The balanced adder tree reduced the longest
+topological path by approximately 25.8%.
+However, ABC-mapped cell count increased.
+
+Physical timing improvement requires
+target-specific timing analysis.

@@ -1,0 +1,32 @@
+ANN–LIF ARTIX-7 RESOURCE UTILIZATION REPORT
+================================================
+Target: Xilinx Artix-7 XC7A100T
+Tool: Yosys 0.33
+Architecture: Three-layer ANN + 254 dual-channel LIF neurons
+Synthesis: synth_xilinx -family xc7
+
+MAPPED RESOURCES
+------------------------------------------------
+LUTs: 29393 / 63400 (46.36%) - WITHIN CAPACITY
+Flip-flops: 8037 / 126800 (6.34%) - WITHIN CAPACITY
+DSP48E1: 259 / 240 (107.92%) - OVER CAPACITY
+BRAM36-equivalent blocks: 0 / 135 (0.00%) - WITHIN CAPACITY
+
+Additional mapped resources:
+CARRY4: 2688
+BUFG: 1
+Total mapped cells: 50210
+Estimated logic cells: 21193
+
+SYNTHESIS CHECK
+Structural problems: 0
+Synthesis result: PASS
+
+ENGINEERING OBSERVATION
+The estimated DSP48E1 requirement exceeds the XC7A100T capacity.
+Resource optimization or a larger FPGA target is required.
+
+LIMITATIONS
+These are Yosys synthesis mapping estimates.
+No physical FPGA placement or routing was performed.
+No hardware timing, power, or energy measurements are claimed.

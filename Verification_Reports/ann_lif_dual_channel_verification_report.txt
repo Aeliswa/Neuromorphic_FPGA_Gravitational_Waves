@@ -1,0 +1,50 @@
+ANN–LIF DUAL-CHANNEL NUMERICAL VERIFICATION REPORT
+==================================================
+
+Architecture:
+127 positive-channel LIF neurons
+127 negative-channel LIF neurons
+254 total LIF neurons
+
+Input:
+Source: Verified ANN prediction memory
+Samples: 26
+Predictions per sample: 127
+Total ANN predictions: 3302
+
+LIF Configuration:
+Fixed-point format: Q4.12
+Leak factor: 0.875 (3584)
+Threshold: 1.0 (4096)
+Membrane reset after spike: Zero
+Refractory period: Not implemented
+
+RTL Verification:
+Simulation tool: Icarus Verilog
+Testbench: tb_ann_lif_dual_channel.v
+RTL wrapper: ann_lif_dual_channel.v
+
+NUMERICAL COMPARISON
+--------------------
+Spike comparisons: 6604 / 6604
+Membrane comparisons: 6604 / 6604
+Total comparisons: 13208
+Total mismatches: 0
+
+SPIKE ACTIVITY
+--------------
+Positive-channel spikes: 161
+Negative-channel spikes: 126
+Combined spikes: 287
+Neuron updates: 6604
+
+RESULT:
+BIT-EXACT VERIFICATION PASS
+
+LIMITATIONS:
+Verification was performed using RTL simulation.
+No physical FPGA implementation or hardware measurement
+has been performed.
+Spike activity demonstrates the selected numerical
+encoding behavior, not improved gravitational-wave
+detection sensitivity or prediction accuracy.

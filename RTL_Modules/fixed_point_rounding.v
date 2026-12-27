@@ -1,4 +1,3 @@
-
 module fixed_point_rounding (
     input wire signed [31:0] data_in,
     output reg signed [15:0] data_out

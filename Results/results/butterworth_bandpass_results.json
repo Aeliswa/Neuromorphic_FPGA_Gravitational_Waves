@@ -1,0 +1,12 @@
+{
+    "filter": "Butterworth Band-Pass",
+    "filter_order": 4,
+    "low_cutoff_hz": 1.0,
+    "high_cutoff_hz": 5.0,
+    "sampling_frequency_hz": 100,
+    "original_std": 0.6392697740955123,
+    "filtered_std": 0.6303326654965155,
+    "original_rms": 0.6392698502970584,
+    "filtered_rms": 0.630333200555235,
+    "std_reduction_percent": 1.3980183267137543
+}

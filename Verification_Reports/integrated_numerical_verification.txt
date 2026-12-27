@@ -1,0 +1,8 @@
+INTEGRATED NUMERICAL VERIFICATION
+---------------------------------
+Total comparisons: 3302
+Matching values: 3302
+Mismatches: 0
+Maximum absolute error (LSB): 0
+Mean absolute error (LSB): 0.000000
+Result: EXACT MATCH

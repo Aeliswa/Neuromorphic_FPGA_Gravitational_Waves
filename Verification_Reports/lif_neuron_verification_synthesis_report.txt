@@ -1,0 +1,79 @@
+LEAKY INTEGRATE-AND-FIRE (LIF) NEURON
+VERIFICATION AND SYNTHESIS REPORT
+=================================
+
+1. RTL DESIGN
+-------------
+Module: lif_neuron.v
+Architecture: Discrete-time Leaky Integrate-and-Fire neuron
+Fixed-point format: Q4.12
+Leak factor: 0.875
+Threshold: 1.0
+Spike behavior: Single-cycle pulse
+Membrane behavior: Reset to zero after threshold crossing
+
+2. FUNCTIONAL VERIFICATION
+--------------------------
+Testbench: tb_lif_neuron.v
+Compilation: PASS
+Compiler warnings: NONE
+Simulation: PASS
+
+Asynchronous reset: PASS
+First membrane integration: PASS
+Leakage and integration: PASS
+Threshold firing and membrane reset: PASS
+Single-cycle spike pulse: PASS
+Reset after activity: PASS
+
+Total tests: 6
+Passed: 6
+Failed: 0
+
+3. GENERIC YOSYS SYNTHESIS
+--------------------------
+Yosys version: 0.33
+Total generic cells: 426
+Flip-flop cells: 17
+Memory bits: 0
+Design-check problems: 0
+
+4. ARTIX-7 FPGA MAPPING
+-----------------------
+Target family: Xilinx Artix-7
+Total mapped cells: 74
+
+LUT2: 19
+LUT4: 16
+LUT5: 4
+LUT6: 8
+Total LUTs: 47
+
+FDCE: 17
+DSP48E1: 1
+CARRY4: 8
+BUFG: 1
+
+Estimated logic cells: 30
+Design-check problems: 0
+
+5. LIMITATIONS
+--------------
+- Standalone LIF neuron; not yet integrated into the
+  three-layer gravitational-wave processing pipeline.
+- Generic and Artix-7 synthesis statistics are estimates.
+- No physical FPGA implementation or board-level testing.
+- No measured power, energy, or operating frequency.
+- Simplified discrete-time neuron model; no refractory period.
+
+6. CONCLUSION
+-------------
+The standalone fixed-point LIF neuron compiled without
+warnings, passed all six functional tests, and was
+successfully mapped using Yosys for the Artix-7 family.
+
+This establishes a verified neuromorphic building block
+for future event-driven architecture development.
+
+=================================
+END OF REPORT

@@ -1,0 +1,9 @@
+{
+    "experiment": "Seismic Frequency-Domain Analysis",
+    "sampling_frequency_hz": 100,
+    "number_of_samples": 6000,
+    "frequency_resolution_hz": 0.016666666666666666,
+    "filter": "Butterworth Low-Pass",
+    "cutoff_frequency_hz": 5,
+    "analysis": "Original vs Filtered FFT"
+}

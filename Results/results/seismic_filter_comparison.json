@@ -1,0 +1,21 @@
+{
+    "experiment": "Seismic Filter Comparison",
+    "sampling_frequency_hz": 100,
+    "original": {
+        "standard_deviation": 0.6392697740955123,
+        "rms": 0.6392698502970584
+    },
+    "lowpass": {
+        "cutoff_hz": 5,
+        "standard_deviation": 0.6300700985260349,
+        "rms": 0.6300701860161961,
+        "std_reduction_percent": 1.43909127918551
+    },
+    "bandpass": {
+        "low_cutoff_hz": 1,
+        "high_cutoff_hz": 5,
+        "standard_deviation": 0.6303326654965155,
+        "rms": 0.630333200555235,
+        "std_reduction_percent": 1.3980183267137543
+    }
+}

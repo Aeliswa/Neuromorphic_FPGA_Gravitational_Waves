@@ -1,0 +1,19 @@
+
+RTL ARCHITECTURE COMPARISON
+===========================
+
+Original chained addition:
+Generic Yosys cells: 292
+ABC mapped cells: 266
+
+Balanced adder tree:
+Generic Yosys cells: 292
+ABC mapped cells: 329
+
+Both architectures:
+Flip-flops: 17
+Structural problems: 0
+
+Conclusion:
+The balanced adder did not reduce mapped cell count.
+Timing analysis is still required.

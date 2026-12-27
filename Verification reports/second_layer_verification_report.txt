@@ -1,0 +1,20 @@
+
+SECOND LAYER MULTI-SAMPLE VERIFICATION
+======================================
+
+Architecture: 64 Inputs -> 32 Outputs
+Test samples: 26
+Total output comparisons: 832
+
+Passed comparisons: 832
+Failed comparisons: 0
+
+Simulation tool: Icarus Verilog
+Input format: Q4.12
+Weight format: Q4.12
+Accumulator format: Q8.24
+Activation: ReLU
+Rounding: Nearest, half-away-from-zero
+Output: Signed 16-bit Q4.12
+
+RESULT: ALL TESTS PASSED

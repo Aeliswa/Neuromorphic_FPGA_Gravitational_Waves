@@ -1,0 +1,13 @@
+{
+    "model": "SeismicNoiseModel",
+    "architecture": "4-16-8-1",
+    "epochs": 100,
+    "optimizer": "Adam",
+    "learning_rate": 0.001,
+    "test_metrics": {
+        "MSE": 0.069039486348629,
+        "RMSE": 0.2627536609614203,
+        "MAE": 0.2151748090982437,
+        "R2_score": 0.5162699222564697
+    }
+}

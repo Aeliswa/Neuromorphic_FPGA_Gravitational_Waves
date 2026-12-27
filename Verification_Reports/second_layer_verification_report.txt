@@ -1,0 +1,12 @@
+SECOND-LAYER VERIFICATION REPORT
+---------------------------------
+Total samples: 26
+Total output comparisons: 832
+Passed samples: 26
+Failed samples: 0
+Failed comparisons: 0
+Result: ALL TESTS PASSED
+
+Verification tool: Icarus Verilog
+Architecture: 64-input to 32-output second layer
+Reference: Python fixed-point model

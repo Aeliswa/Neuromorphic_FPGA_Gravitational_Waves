@@ -1,5 +1,3 @@
-second_layer.v
-
 module second_layer (
     input wire clk,
     input wire rst,

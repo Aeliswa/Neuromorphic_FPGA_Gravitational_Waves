@@ -1,0 +1,29 @@
+TWO-LAYER NEURAL NETWORK RTL VERIFICATION
+==========================================
+
+FIRST LAYER
+-----------
+Test samples: 26
+Output comparisons: 1664
+Passed comparisons: 1664
+Failed comparisons: 0
+Status: PASS
+
+SECOND LAYER
+------------
+Test samples: 26
+Output comparisons: 832
+Passed comparisons: 832
+Failed comparisons: 0
+Status: PASS
+
+OVERALL SUMMARY
+---------------
+Total samples: 26
+Total output comparisons: 2496
+Total passed: 2496
+Total failed: 0
+Overall result: ALL TESTS PASSED
+
+Verification tool: Icarus Verilog
+Reference: Python fixed-point model

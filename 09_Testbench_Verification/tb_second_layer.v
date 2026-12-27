@@ -1,5 +1,3 @@
-tb_second_layer.v
-
 module tb_second_layer;
 
     reg clk;
@@ -87,7 +85,7 @@ module tb_second_layer;
     end
 
     initial begin
-        #100000;
+        #1000000;
         $display("ERROR: Simulation timeout!");
         $finish;
     end

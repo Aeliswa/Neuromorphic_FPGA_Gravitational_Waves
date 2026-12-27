@@ -1,0 +1,53 @@
+FIXED-POINT NEURAL NETWORK PARAMETER EXPORT
+-------------------------------------------
+
+Weight and bias format: Signed 16-bit Q4.12
+Accumulator format: Signed 32-bit Q8.24
+
+EXPORTED PARAMETERS
+-------------------
+
+network.0.weight
+Shape: (64, 127)
+Minimum: -579
+Maximum: 554
+Decimal file: network_0_weight.txt
+Hex file: network_0_weight.mem
+
+network.0.bias
+Shape: (64,)
+Minimum: -405
+Maximum: 508
+Decimal file: network_0_bias.txt
+Hex file: network_0_bias.mem
+
+network.2.weight
+Shape: (32, 64)
+Minimum: -675
+Maximum: 845
+Decimal file: network_2_weight.txt
+Hex file: network_2_weight.mem
+
+network.2.bias
+Shape: (32,)
+Minimum: -510
+Maximum: 554
+Decimal file: network_2_bias.txt
+Hex file: network_2_bias.mem
+
+network.4.weight
+Shape: (127, 32)
+Minimum: -1038
+Maximum: 1040
+Decimal file: network_4_weight.txt
+Hex file: network_4_weight.mem
+
+network.4.bias
+Shape: (127,)
+Minimum: -526
+Maximum: 665
+Decimal file: network_4_bias.txt
+Hex file: network_4_bias.mem
+
+Verification: All 6 decimal files passed.
+Verification: All 6 hexadecimal files passed.

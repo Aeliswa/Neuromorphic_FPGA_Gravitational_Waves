@@ -1,0 +1,37 @@
+
+ARTIX-7 XC7A100T RESOURCE ANALYSIS
+=================================
+
+Target: Xilinx Artix-7 XC7A100T
+Synthesis tool: Yosys
+Architecture: 127 -> 64 -> 32 -> 127
+
+SYNTHESIS RESULT: PASS
+RTL WARNINGS: 0
+
+RESOURCE UTILIZATION
+--------------------
+LUTs: 13501 / 63400 (21.29%)
+Flip-flops: 3720 / 126800 (2.93%)
+DSP48E1: 5 / 240 (2.08%)
+36-Kb BRAM: 0 / 135 (0.00%)
+
+Additional mapped resources:
+CARRY4: 148
+MUXF7: 5871
+MUXF8: 1795
+BUFG: 1
+
+Total mapped cells: 25219
+
+OBSERVATION
+-----------
+No block RAM was inferred in this synthesis result.
+Memory implementation optimization is recommended.
+
+LIMITATIONS
+-----------
+Generic synthesis mapping only.
+No physical FPGA implementation.
+No placement and routing.
+No measured power or operating frequency.

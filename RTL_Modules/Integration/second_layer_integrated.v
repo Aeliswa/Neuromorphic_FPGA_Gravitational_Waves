@@ -14,7 +14,7 @@ module second_layer_integrated (
     reg [5:0] input_idx;
     reg [4:0] neuron_idx;
 
-    reg signed [15:0] current_input;
+    wire signed [15:0] current_input;
     reg signed [31:0] accumulator;
 
     wire signed [31:0] product;

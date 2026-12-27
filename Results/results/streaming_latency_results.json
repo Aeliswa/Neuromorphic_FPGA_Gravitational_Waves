@@ -1,0 +1,12 @@
+{
+    "experiment": "Block-Based Sensor Processing Latency",
+    "number_of_sensors": 4,
+    "sampling_frequency_hz": 100,
+    "block_size_samples": 100,
+    "number_of_blocks": 10,
+    "average_latency_ms": 0.030977000187704107,
+    "maximum_latency_ms": 0.10993300020345487,
+    "block_time_budget_ms": 1000.0,
+    "processing_operation": "Mean across four sensor channels",
+    "execution_environment": "Google Colab CPU"
+}

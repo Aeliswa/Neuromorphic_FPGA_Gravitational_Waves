@@ -1,0 +1,33 @@
+Q4.12 FIXED-POINT LIGO ANALYSIS
+================================
+
+Dataset:
+LIGO Hanford (H1), GW150914
+
+Total samples: 16384
+
+Fixed-point format: Q4.12
+Total width: 16 bits
+Fractional bits: 12
+
+Quantization:
+Maximum normalized error: 0.0001220689
+Mean normalized error: 0.0000613017
+
+Physical strain reconstruction:
+Maximum error: 8.1622311e-23
+Mean error: 4.0989884e-23
+
+Original standard deviation: 2.36285269e-19
+Reconstructed standard deviation: 2.36285245e-19
+
+Conclusion:
+Q4.12 quantization successfully represented the
+normalized LIGO strain samples. The original physical
+strain was reconstructed using the normalization scale
+factor, with very small reconstruction error.
+
+Note:
+This analysis evaluates software-level fixed-point
+quantization. It does not yet represent FPGA hardware
+implementation or resource utilization.

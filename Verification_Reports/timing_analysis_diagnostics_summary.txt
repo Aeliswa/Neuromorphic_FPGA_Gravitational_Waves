@@ -1,0 +1,22 @@
+TIMING ANALYSIS DIAGNOSTICS
+---------------------------
+Target: Xilinx Artix-7 XC7A100T
+Tool: Yosys 0.33
+Synthesis and path-analysis command: Completed
+Reported topological path length: 461
+Loop warnings: 740347
+Errors: 0
+
+IMPORTANT:
+The topological path result is preliminary.
+A validated critical-path delay is not available.
+No physical placement and routing performed.
+No measured maximum operating frequency.
+No physical FPGA timing measurement.
+
+Simulation performance:
+Completed samples: 26
+Total clock cycles: 370474
+Average cycles per sample: 14249
+Prediction comparisons: 3302
+Mismatches: 0

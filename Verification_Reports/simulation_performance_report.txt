@@ -1,0 +1,26 @@
+SIMULATION PERFORMANCE ANALYSIS
+--------------------------------
+Project: Neuromorphic FPGA-Based Gravitational Wave Processing
+Architecture: 127 -> 64 -> 32 -> 127
+Target: Xilinx Artix-7 XC7A100T (synthesis target)
+
+SIMULATION RESULTS
+Total completed samples: 26
+Total clock cycles: 370474
+Average cycles per sample: 14249.00
+Integer cycles per sample: 14249
+
+FUNCTIONAL VERIFICATION
+Three-layer integrated execution: PASS
+Prediction comparisons: 3302
+Mismatches: 0
+Numerical result: EXACT MATCH
+
+TIMING LIMITATIONS
+No physical FPGA board measurement performed.
+No placement-and-routing timing report available.
+No validated critical-path delay in nanoseconds.
+No measured maximum operating frequency.
+
+The cycle count represents RTL simulation behaviour.
+It does not establish physical FPGA speed or real-time performance.

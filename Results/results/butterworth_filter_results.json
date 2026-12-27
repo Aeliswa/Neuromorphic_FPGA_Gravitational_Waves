@@ -1,0 +1,11 @@
+{
+    "filter": "Butterworth Low-Pass",
+    "filter_order": 4,
+    "cutoff_frequency_hz": 5,
+    "sampling_frequency_hz": 100,
+    "original_std": 0.6392697740955123,
+    "filtered_std": 0.6300700985260349,
+    "original_rms": 0.6392698502970584,
+    "filtered_rms": 0.6300701860161961,
+    "std_reduction_percent": 1.43909127918551
+}

@@ -1,0 +1,58 @@
+POWER ESTIMATION AND SWITCHING ACTIVITY REPORT
+================================================
+
+Project: Neuromorphic FPGA-Based Gravitational Wave Processing
+
+1. SIMULATION CONFIGURATION
+---------------------------
+Simulator: Icarus Verilog 12.0
+Waveform format: VCD
+VCD timescale: 1 ps
+Simulation duration: 0.0037048 seconds
+Clock period: 10 ns
+Simulation clock frequency: 100 MHz
+Completed samples: 26
+Clock cycles: 370474
+End-to-end simulation: PASS
+
+2. VERIFIED INTERFACE SWITCHING ACTIVITY
+----------------------------------------
+Signal          Transitions       Bit Toggles
+clk             740960             740960
+rst                  1                  1
+start                2                  2
+sample_idx          25                 47
+sample_done         52                 52
+done                 1                  1
+prediction_bus    3326              49560
+
+3. SWITCHING RATES
+------------------
+Clock transitions/second: 200000000
+Prediction bus transitions/second: 897754.26
+Prediction bus bit toggles/second: 13377240.34
+
+4. POWER ESTIMATION STATUS
+--------------------------
+Switching activity was measured from the corrected VCD waveform.
+The measurements cover seven captured top-level interface signals.
+
+A reliable numerical power estimate in watts cannot be established
+from these measurements alone. Device-specific capacitance, voltage,
+implementation data, and internal switching activity are required.
+
+Vivado and Xilinx Power Estimator were unavailable in this environment.
+No physical FPGA power or energy measurement was performed.
+
+5. CONCLUSION
+-------------
+The integrated three-layer design completed all 26 test samples.
+The corrected waveform was successfully parsed and switching
+activity was measured for the captured interface signals.
+
+This report documents simulation-based switching activity only.
+It does not claim measured FPGA power, energy efficiency, or
+physical hardware performance.
+
+================================================
+END OF REPORT

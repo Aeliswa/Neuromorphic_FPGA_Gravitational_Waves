@@ -1,0 +1,18 @@
+THIRD-LAYER RTL VERIFICATION
+============================
+
+Architecture: 32 inputs -> 127 outputs
+Test samples: 26
+Total comparisons: 3302
+Failed comparisons: 0
+
+Input source:
+Second-layer fixed-point reference outputs.
+
+Layer 2 -> Layer 3 continuity:
+832 / 832 exact matches.
+
+RTL simulation:
+ALL TESTS PASSED
+
+Tool: Icarus Verilog
